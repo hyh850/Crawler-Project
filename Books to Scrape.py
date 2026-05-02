@@ -17,6 +17,7 @@ while True:
     url = f"{base_url}catalogue/page-{page}.html"
     print(f"正在爬取：{url}")
     r = requests.get(url)
+
     soup = BeautifulSoup(r.text, "lxml")
     lists = soup.find_all("article", class_="product_pod")
     for book in lists:

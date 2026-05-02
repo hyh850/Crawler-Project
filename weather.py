@@ -14,8 +14,6 @@ city_codes = {
 headers = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 SLBrowser/9.0.8.3131 SLBChan/103 SLBVPV/64-bit",
 }
-# print(city_codes.items())
-
 
 datas = []
 for city, code in city_codes.items():

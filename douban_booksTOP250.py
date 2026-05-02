@@ -3,6 +3,7 @@ import requests
 from bs4 import BeautifulSoup
 
 url = "https://book.douban.com/top250?start=25"
+
 headers = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 SLBrowser/9.0.8.3131 SLBChan/103 SLBVPV/64-bit",
     "Cookie": "dbcl2=250697316:+GmFMTfWM84; bid=lR617ASBmTQ"
